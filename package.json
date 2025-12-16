@@ -1,0 +1,12 @@
+{
+  "name": "websocket-popup-demo",
+  "version": "1.0.0",
+  "description": "Node.js WebSocket server with admin controls to trigger popups on user pages.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.15.1"
+  }
+}
